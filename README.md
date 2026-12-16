@@ -69,9 +69,8 @@ Make sure Java JDK is installed.
 Open a terminal in the project directory and run:
 
 ```bash
-cd src
-javac *.java
-java Main
+javac src/main/java/*.java
+java -cp src/main/java Main
 ```
 
 ## D. Program Output
