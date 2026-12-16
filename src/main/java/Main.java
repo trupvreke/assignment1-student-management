@@ -1,7 +1,6 @@
 
 public class Main {
 
-    // Find student with the highest GPA
     public static Student getTopStudent(Student[] arr) {
         if (arr == null || arr.length == 0) {
             return null;
@@ -21,7 +20,6 @@ public class Main {
         return top;
     }
 
-    // Count honors students
     public static int countHonors(Student[] arr) {
         int count = 0;
 
@@ -34,7 +32,6 @@ public class Main {
         return count;
     }
 
-    // Calculate total credits
     public static int totalCredits(Student[] arr) {
         int total = 0;
 
@@ -47,10 +44,8 @@ public class Main {
         return total;
     }
 
-    // Main method
     public static void main(String[] args) {
 
-        // Create students
         Student[] students = new Student[5];
 
         students[0] = new Student("Alex", "S001", "IT");
@@ -59,7 +54,6 @@ public class Main {
         students[3] = new Student("Maria", "S004", "Software Engineering");
         students[4] = new Student("David", "S005", "Cybersecurity");
 
-        // Update GPA and credits
         students[0].updateGPA(3.8);
         students[1].updateGPA(3.2);
         students[2].updateGPA(3.6);
@@ -72,23 +66,19 @@ public class Main {
         students[3].addCredits(35);
         students[4].addCredits(20);
 
-        // Print all students
         System.out.println("===== STUDENT INFORMATION =====");
 
         for (int i = 0; i < students.length; i++) {
             System.out.println(students[i]);
         }
 
-        // Create a course
         Course programming =
                 new Course("Programming", "Mr. Smith", 5);
 
-        // Add students to course
         for (int i = 0; i < students.length; i++) {
             programming.addStudent(students[i], i);
         }
 
-        // Course information
         System.out.println("\n===== COURSE INFORMATION =====");
         System.out.println(programming);
 

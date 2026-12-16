@@ -1,19 +1,16 @@
 
 public class Course {
 
-    // Private fields
     private String courseName;
     private String instructor;
     private Student[] students;
 
-    // Constructor
     public Course(String courseName, String instructor, int size) {
         this.courseName = courseName;
         this.instructor = instructor;
         this.students = new Student[size];
     }
 
-    // Add student to array
     public void addStudent(Student s, int index) {
         if (index >= 0 && index < students.length && s != null) {
             students[index] = s;
@@ -22,7 +19,6 @@ public class Course {
         }
     }
 
-    // Calculate average GPA
     public double courseAverageGPA() {
         double sum = 0;
         int count = 0;
@@ -41,7 +37,6 @@ public class Course {
         return sum / count;
     }
 
-    // Find student with highest credits
     public Student highestCreditStudent() {
         Student highest = null;
 
@@ -57,7 +52,6 @@ public class Course {
         return highest;
     }
 
-    // Display course information
     @Override
     public String toString() {
         int count = 0;

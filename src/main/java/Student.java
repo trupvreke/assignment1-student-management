@@ -1,14 +1,12 @@
 
 public class Student {
 
-    // Private fields
     private String name;
     private String id;
     private String major;
     private double gpa;
     private int credits;
 
-    // Constructor
     public Student(String name, String id, String major) {
         this.name = name;
         this.id = id;
@@ -17,7 +15,6 @@ public class Student {
         this.credits = 0;
     }
 
-    // Getters
     public String getName() {
         return name;
     }
@@ -38,7 +35,6 @@ public class Student {
         return credits;
     }
 
-    // Setters
     public void setName(String name) {
         if (name != null && !name.trim().isEmpty()) {
             this.name = name;
@@ -69,24 +65,20 @@ public class Student {
         }
     }
 
-    // Add credits
     public void addCredits(int c) {
         if (c > 0) {
             credits += c;
         }
     }
 
-    // Update GPA
     public void updateGPA(double newGPA) {
         setGpa(newGPA);
     }
 
-    // Check honors status
     public boolean isHonors() {
         return gpa >= 3.5;
     }
 
-    // Convert student information to text
     @Override
     public String toString() {
         return "Student: " + name +
